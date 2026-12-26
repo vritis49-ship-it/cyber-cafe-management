@@ -19,6 +19,9 @@ A Java-based management system designed to streamline daily cyber café operatio
 - `ServiceType.java` – Enum defining supported service categories.
 - `In.java` – Utility class for structured console input handling.
 
+## System Design 
+![UML Class Diagram](classdiagram.drawio.png)
+
 ## Tech Stack & Concepts
 - **Language:** Java
 - **OOP Concepts:** Interfaces, Inheritance, Polymorphism, Encapsulation, Enums
